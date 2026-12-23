@@ -78,6 +78,8 @@ type ClokiBaseSettingServer struct {
 		LogPatternsSimilarity   float64 `json:"log_patterns_similarity" mapstructure:"pattern_similarity" default:"0.7"`
 		LogPatternsReadLimit    int     `json:"log_patterns_read_limit" mapstructure:"patterns_read_limit" default:"300"`
 		LogPatternsDownsampling float64 `json:"log_patterns_downsampling" mapstructure:"patterns_downsampling" default:"1"`
+		LogPatternsMaxLineKB    int     `json:"log_patterns_max_line_kb" mapstructure:"patterns_max_line_kb" default:"16"`
+		LogPatternsQueueMB      int     `json:"log_patterns_queue_mb" mapstructure:"patterns_queue_mb" default:"64"`
 	} `json:"drilldown_settings" mapstructure:"drilldown_settings"`
 
 	SYSTEM_SETTINGS struct {
