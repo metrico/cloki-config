@@ -4,7 +4,7 @@ import (
 	"github.com/metrico/cloki-config/config/deleter"
 	"github.com/metrico/cloki-config/config/reader"
 	"github.com/metrico/cloki-config/config/writer"
-	"gopkg.in/go-playground/validator.v9"
+	"github.com/go-playground/validator/v10"
 	"strings"
 )
 
